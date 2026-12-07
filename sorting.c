@@ -2,7 +2,6 @@
 #include <stdlib.h>
 #include <time.h>
 
-
 void bubbleSort(int a[], int n) {
     for (int i = 0; i < n - 1; i++) {
 
@@ -53,13 +52,6 @@ int main(void) {
     int jumlah = 5;
 
     srand(10);
-
-    FILE *fp = fopen("hasil_bubble.csv", "w");
-    if (fp == NULL) {
-        printf("File gagal dibuka.\n");
-        return 1;
-    }
-    fprintf(fp, "Ukuran_Data,Waktu,Memori\n");
 
     printf("DATA | BUBBLE SORT | SELECTION SORT |INSERTION SORT\n");
 
