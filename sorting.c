@@ -4,7 +4,6 @@
 
 void bubbleSort(int a[], int n) {
     for (int i = 0; i < n - 1; i++) {
-
         for (int j = 0; j < n - 1 - i; j++) {
             if (a[j] > a[j + 1]) {
                 int temp = a[j];
@@ -18,13 +17,11 @@ void bubbleSort(int a[], int n) {
 void selectionSort(int a[], int n) {
     for (int i = 0; i < n - 1; i++) {
         int minIdx = i;
-
         for (int j = i + 1; j < n; j++) {
             if (a[j] < a[minIdx]) {
                 minIdx = j;
             }
         }
-
         int temp = a[i];
         a[i] = a[minIdx];
         a[minIdx] = temp;
@@ -35,16 +32,13 @@ void insertionSort(int a[], int n) {
     for (int i = 1; i < n; i++) {
         int key = a[i];
         int j = i - 1;
-
         while (j >= 0 && a[j] > key) {
             a[j + 1] = a[j];
             j--;
         }
-
         a[j + 1] = key;
     }
 }
-
 
 int main(void) {
 
@@ -91,8 +85,7 @@ int main(void) {
         insertionSort(dataInsertion, n);
         clock_t selesaiInsertion = clock();
         double waktuInsertion = (double)(selesaiInsertion - mulaiInsertion) / CLOCKS_PER_SEC;
-
-
+        
         printf("%d | %.8f s\n | %.8f s\n | %.8f s\n | %.0f byte\n", n, waktuBubble, waktuSelection, waktuInsertion, memori);
 
         free(data);
